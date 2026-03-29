@@ -5,6 +5,7 @@
 	
 	if (user == null) {
 		response.sendRedirect("index.jsp");
+		return;
 	}
 %>
 <!DOCTYPE html>
@@ -16,6 +17,7 @@
 <body>
 	<h2>Welcome to Bank DashBord 🎉</h2>
 
+	<a href = "deposit.jsp">Deposit Money</a><br><br>
 	<a href="logout">Logout</a>
 </body>
 </html>
